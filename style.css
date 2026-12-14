@@ -1,6 +1,6 @@
 @font-face {
     font-family: "Overseer";
-    src: url("fonts/Overseer\ Italic.otf");
+    src: url("Overseer\ Italic.otf");
 }
 *{
     box-sizing: border-box;
@@ -69,7 +69,7 @@ body {
     text-align: center;
     padding: 200px 100px;
     background-color: #3c230a;
-    background-image: url("images/background2.webp") ;
+    background-image: url("background2.webp") ;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -121,7 +121,7 @@ body {
 
 
 .Services {
-    background-image: url("images/SierraMadreCasinoLogo.webp"); 
+    background-image: url("SierraMadreCasinoLogo.webp"); 
     border-bottom: 2px solid #e67300;
     border-top: 2px solid #e67300;
     text-align: center;
@@ -135,7 +135,7 @@ body {
 }
 
 .card1 {
-    background-image: url("images/casino.webp");
+    background-image: url("casino.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -149,7 +149,7 @@ body {
 }
 
 .card2 {
-    background-image: url("images/lounge.webp");
+    background-image: url("lounge.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -162,7 +162,7 @@ body {
     border-radius: 10px;
 }
 .card3 {
-    background-image: url("images/Theater.jpg");
+    background-image: url("Theater.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -175,7 +175,7 @@ body {
     border-radius: 10px;
 }
 .card4 {
-    background-image: url("images/suite.webp");
+    background-image: url("suite.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -232,7 +232,7 @@ body {
     text-align: center;
     padding: 200px 100px;
     background-color: #3c230a;
-    background-image: url("images/Theater.jpg") ;
+    background-image: url("Theater.jpg") ;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
