@@ -120,8 +120,6 @@ body {
 
 .Services {
     background-image: url("SierraMadreCasinoLogo.webp");
-    background-size: cover;
-    background-position: center;
     border-bottom: 2px solid #e67300;
     border-top: 2px solid #e67300;
     text-align: center;
