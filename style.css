@@ -10,7 +10,7 @@
 body {
     background-color: #101014;
     color: white;
-    font-family: Arial;
+    font-family: Overseer;
     margin: 0;
 }
 #musicButton {
@@ -69,12 +69,10 @@ body {
     text-align: center;
     padding: 200px 100px;
     background-color: #3c230a;
-    background-image: url("background2.webp") ;
+    background-image: url("background2.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-size:cover ;
-    background-position: center;
 }
 
 .main h2 {
@@ -121,7 +119,9 @@ body {
 
 
 .Services {
-    background-image: url("SierraMadreCasinoLogo.webp"); 
+    background-image: url("SierraMadreCasinoLogo.webp");
+    background-size: cover;
+    background-position: center;
     border-bottom: 2px solid #e67300;
     border-top: 2px solid #e67300;
     text-align: center;
