@@ -39,14 +39,14 @@ body {
     border-bottom: 2px solid #e67300;
 }
 
-.header h1 {
+.header h2 {
     font-family: "Overseer";
     text-align:start;
     display:ruby;
     color: white;
 }
 
-.header h1 span {
+.header h2 span {
     color: #e67300;
 }
 
