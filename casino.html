@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>The Casino | Sierra Madre Casino</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="casino.ico">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .detail-hero {
+            min-height: 340px;
+            padding: 100px 20px;
+            text-align: center;
+            background-image: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.72)), url("casino.webp");
+            background-size: cover;
+            background-position: center;
+            border-bottom: 2px solid #e67300;
+        }
+        .detail-hero h2 {
+            color: #e67300;
+            font-size: 42px;
+        }
+        .detail-hero p {
+            color: white;
+            font-size: 19px;
+        }
+        .detail-content {
+            background-color: #18181e;
+            text-align: center;
+            padding: 45px 20px;
+        }
+        .detail-content > p {
+            max-width: 800px;
+            margin: 15px auto 30px;
+            line-height: 1.7;
+        }
+        .feature-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+        .feature {
+            width: 210px;
+            padding: 20px;
+            background-color: #24242c;
+            border: 1px solid #e67300;
+            border-radius: 8px;
+        }
+        .feature h3 { color: #e67300; }
+        .return-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            color: white;
+            background-color: #e67300;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .return-link:hover { background-color: #a94f00; }
+        @media screen and (max-width: 600px) {
+            .detail-hero h2 { font-size: 30px; }
+            .feature { width: 90%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Sierra<span>Madre</span>Casino</h1>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#Services">Services</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </div>
+
+    <section class="detail-hero">
+        <h2>The Casino</h2>
+        <p>Test your luck beneath the lights of the Sierra Madre.</p>
+    </section>
+
+    <section class="detail-content">
+        <h2>The Casino</h2>
+        <p>Step into the heart of the resort. Discover the games, the atmosphere, and the excitement waiting inside the Sierra Madre Casino.</p>
+        <div class="feature-list">
+            <article class="feature">
+                <h3>Roulette</h3>
+                <p>Take your place at the roulette table.</p>
+            </article>
+            <article class="feature">
+                <h3>Blackjack</h3>
+                <p>Enjoy a classic card game in a luxurious setting.</p>
+            </article>
+            <article class="feature">
+                <h3>Slot Machines</h3>
+                <p>Try your luck at the slot machines.</p>
+            </article>
+            <article class="feature">
+                <h3>High Stakes Tables</h3>
+                <p>An exclusive table experience for our guests.</p>
+            </article>
+        </div>
+        <a class="return-link" href="index.html#Services">Back to Our World</a>
+    </section>
+
+    <div class="contact">
+        <h2>Sierra Madre Casino</h2>
+        <p>Leave the world behind. Begin Again.</p>
+    </div>
+</body>
+</html>
